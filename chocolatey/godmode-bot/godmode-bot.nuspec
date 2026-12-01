@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
+  <metadata>
+    <id>godmode-bot</id>
+    <version>0.2.84</version>
+    <packageSourceUrl>https://github.com/codextde/godmode-packages/tree/main/chocolatey/godmode-bot</packageSourceUrl>
+    <owners>codext</owners>
+    <title>Godmode Bot</title>
+    <authors>Codext GmbH</authors>
+    <projectUrl>https://usegodmode.com</projectUrl>
+    <iconUrl>https://usegodmode.com/favicon.svg</iconUrl>
+    <copyright>© 2026 Codext GmbH</copyright>
+    <licenseUrl>https://usegodmode.com/legal/terms</licenseUrl>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <tags>godmode ai ai-agent assistant automation claude productivity admin</tags>
+    <summary>AI coworker app that does your computer work in your own browser and apps.</summary>
+    <description><![CDATA[Godmode, also called Godmode Bot, is an AI coworker app for companies, made by Codext GmbH in Germany. It runs on Mac and Windows. You describe a computer task in plain words. Godmode does it in your own browser and apps, signed in with your own logins, and asks before it sends, pays or deletes anything.
+
+## Features
+- Does computer work start to finish in your own browser and desktop apps: email, invoices, portals, spreadsheets, CRM, online shop orders, reports.
+- Signs in with your own logins. Passwords and 2FA codes sit in an encrypted vault on your computer and are typed into the page; the AI only learns that a secret was filled.
+- Asks before it sends, pays, deletes or posts, unless the task already says to go ahead. You can watch every step and take over with one click.
+- Runs automations on a schedule or when an email or message arrives.
+- Takes tasks from the desktop app, the phone app, Slack, Telegram or Microsoft Teams.
+
+## Notes
+- Commercial software with a free trial (verified email, no card). AI model: Claude by Anthropic, with your own Claude Pro or Max plan or Anthropic API key.
+- The installer installs per user (into the profile of the user running Chocolatey).
+- Windows 10 and 11, x64 (runs on ARM through emulation; a native ARM64 installer is on usegodmode.com).
+]]></description>
+    <releaseNotes>https://usegodmode.com</releaseNotes>
+  </metadata>
+</package>
