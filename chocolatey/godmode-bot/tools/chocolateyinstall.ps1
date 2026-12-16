@@ -3,8 +3,8 @@ $ErrorActionPreference = 'Stop'
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
   fileType       = 'exe'
-  url64bit       = 'https://usegodmode.com/download/windows/0.2.84/x64?src=choco'
-  checksum64     = 'd9320a75abea94064f93a07a37fbd5c14f90827833e14756adc96a00f53cfea9'
+  url64bit       = 'https://usegodmode.com/download/windows/0.2.90/x64?src=choco'
+  checksum64     = '45799b7355a77cac3fb7f693e136446a2bc1466a8fb88652ddf84b7ba9fee7fc'
   checksumType64 = 'sha256'
   softwareName   = 'Godmode Bot*'
   silentArgs     = '/S'

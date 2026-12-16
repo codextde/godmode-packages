@@ -2,7 +2,7 @@
 <package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
   <metadata>
     <id>godmode-bot</id>
-    <version>0.2.84</version>
+    <version>0.2.90</version>
     <packageSourceUrl>https://github.com/codextde/godmode-packages/tree/main/chocolatey/godmode-bot</packageSourceUrl>
     <owners>codext</owners>
     <title>Godmode Bot</title>
@@ -18,7 +18,7 @@
 
 ## Features
 - Does computer work start to finish in your own browser and desktop apps: email, invoices, portals, spreadsheets, CRM, online shop orders, reports.
-- Signs in with your own logins. Passwords and 2FA codes sit in an encrypted vault on your computer and are typed into the page; the AI only learns that a secret was filled.
+- Signs in with your own logins. Passwords and 2FA codes sit in an encrypted vault on your computer and are typed into the page. With 'Fill only' in the security settings the AI never sees them.
 - Asks before it sends, pays, deletes or posts, unless the task already says to go ahead. You can watch every step and take over with one click.
 - Runs automations on a schedule or when an email or message arrives.
 - Takes tasks from the desktop app, the phone app, Slack, Telegram or Microsoft Teams.
